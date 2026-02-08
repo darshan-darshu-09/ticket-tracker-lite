@@ -1,0 +1,31 @@
+{
+  "tickets": [
+    {
+      "id": "bdc7",
+      "title": "sdfdfrttfdsf",
+      "description": "fgfgfddfxsrfdxfrfsxsx",
+      "category": "Hardware",
+      "priority": "LOW",
+      "status": "OPEN",
+      "createdAt": "2026-02-08T06:28:34.634Z"
+    },
+    {
+      "id": "5381",
+      "title": "kjfkzjkfzj",
+      "description": "nkskefkfekes",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "OPEN",
+      "createdAt": "2026-02-08T06:31:58.924Z"
+    },
+    {
+      "id": "b2b7",
+      "title": "my arena",
+      "description": "this is an areana match",
+      "category": "Hardware",
+      "priority": "LOW",
+      "status": "OPEN",
+      "createdAt": "2026-02-08T17:41:45.706Z"
+    }
+  ]
+}

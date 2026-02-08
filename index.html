@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ticket Tracker Lite</title>
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+<header>
+  <h1>🎫 Ticket Tracker Lite</h1>
+</header>
+
+<nav>
+  <button id="showAllBtn">All Tickets</button>
+  <button id="scrollFormBtn">Create Ticket</button>
+</nav>
+
+<main>
+
+  <!-- FORM SECTION -->
+  <section class="form-section">
+    <h2 id="formTitle">Create Ticket</h2>
+
+    <form id="ticketForm">
+
+      <input type="hidden" id="ticketId" />
+
+      <label>
+        Title
+        <input type="text" id="title" required minlength="5" />
+      </label>
+
+      <label>
+        Description
+        <textarea id="description" required minlength="10"></textarea>
+      </label>
+
+      <label>
+        Category
+        <select id="category" required>
+          <option value="">Select</option>
+          <option>Hardware</option>
+          <option>Software</option>
+          <option>Access</option>
+          <option>Network</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+      <label>
+        Priority
+        <select id="priority">
+          <option>LOW</option>
+          <option>MEDIUM</option>
+          <option>HIGH</option>
+        </select>
+      </label>
+
+      <label>
+        Status
+        <select id="status">
+          <option>OPEN</option>
+          <option>IN_PROGRESS</option>
+          <option>CLOSED</option>
+        </select>
+      </label>
+
+      <div class="btn-row">
+        <button type="submit" id="submitBtn">Create</button>
+        <button type="button" id="cancelBtn" class="secondary hidden">Cancel Edit</button>
+      </div>
+    </form>
+
+    <div id="errorMsg" class="error hidden"></div>
+  </section>
+
+
+  <!-- LIST SECTION -->
+  <section class="list-section">
+    <h2>Tickets</h2>
+
+    <div id="loading" class="loading hidden">Loading...</div>
+
+    <div id="ticketsContainer"></div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Ticket Tracker Lite — API Version</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
