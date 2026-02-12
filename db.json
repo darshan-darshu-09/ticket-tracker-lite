@@ -6,7 +6,7 @@
       "description": "fgfgfddfxsrfdxfrfsxsx",
       "category": "Hardware",
       "priority": "LOW",
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "createdAt": "2026-02-08T06:28:34.634Z"
     },
     {
@@ -26,6 +26,96 @@
       "priority": "LOW",
       "status": "OPEN",
       "createdAt": "2026-02-08T17:41:45.706Z"
+    },
+    {
+      "id": "635f",
+      "title": "njkiw nmakka",
+      "description": "nncnjskkwooemxs",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-12T11:09:01.647Z"
+    },
+    {
+      "id": "3f3e",
+      "title": "bcjismzn",
+      "description": "xkxknxokokspools",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "OPEN",
+      "createdAt": "2026-02-12T11:09:39.162Z"
+    },
+    {
+      "id": "4386",
+      "title": "jcdiolcmpc",
+      "description": "dcjnijoewnklcx",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-12T12:52:45.302Z"
+    },
+    {
+      "id": "f2ee",
+      "title": "xcfstyikx",
+      "description": "xccsftsiodmdod",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-12T12:55:16.759Z"
+    },
+    {
+      "id": "5815",
+      "title": "scrsxyiuxoixo",
+      "description": "xsfdrwcfcxstyyus",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-12T13:02:13.607Z"
+    },
+    {
+      "id": "4d79",
+      "title": "cczftuxmmdlmx",
+      "description": "ccccccccccccccccccccccc",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-12T13:02:41.303Z"
+    },
+    {
+      "id": "cbba",
+      "title": "appqz",
+      "description": "asixsrcwvzms",
+      "category": "Software",
+      "priority": "LOW",
+      "status": "OPEN",
+      "createdAt": "2026-02-12T13:04:08.921Z"
+    },
+    {
+      "id": "bf7d",
+      "title": "apprentice tech",
+      "description": "training class by syed",
+      "category": "Software",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-12T13:09:56.456Z"
+    },
+    {
+      "id": "a0dd",
+      "title": "apprentice tech",
+      "description": "syed saleem training class",
+      "category": "Software",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-02-12T13:17:21.220Z"
+    },
+    {
+      "id": "9cca",
+      "title": "apprentice tech",
+      "description": "apprentice techapprentice tech",
+      "category": "Hardware",
+      "priority": "MEDIUM",
+      "status": "OPEN",
+      "createdAt": "2026-02-12T13:22:21.307Z"
     }
   ]
 }
